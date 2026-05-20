@@ -1,0 +1,12 @@
+Button
+AnimatedSprite2D
+Camera2D
+TileMapLayer
+OptionButton
+Control
+Container
+CheckBox
+Node2D
+TileMap
+CollisionShape2D
+CharacterBody2D
